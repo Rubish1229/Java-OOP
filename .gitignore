@@ -2,6 +2,10 @@
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
+<<<<<<< HEAD
+=======
+.kotlin
+>>>>>>> e123566 (Basic patterns in java)
 
 ### Eclipse ###
 .apt_generated
